@@ -317,6 +317,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 [![](https://github.com/root3nl/SupportApp/raw/master/Screenshots/generic_light_mode.png)](https://github.com/root3nl/SupportApp)
 
+### Kage
+
+> Lightweight macOS menu-bar engine for encrypted DNS-over-TLS, TLS handshake privacy, multi-feed threat sinkholing, and local network intrusion detection.
+
+**Price:** N/A
+
+**Link:** [https://gitlab.com/YKupriyanov/Kage](https://gitlab.com/YKupriyanov/Kage)
+
 
 
 ## Onboarding Experience
