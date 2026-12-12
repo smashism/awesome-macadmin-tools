@@ -129,6 +129,16 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 [![](images/swiftDialog.png)](https://github.com/swiftDialog/swiftDialog)
 
+### Mac Automation Doctor
+
+> Checks LaunchAgents and LaunchDaemons for missing executables and duplicate labels, then writes local Markdown and JSON reports.
+
+**Price:** $9 minimum for the system-wide edition. Free version for the current user’s LaunchAgents.
+
+**Link:** [https://cenluma.itch.io/mac-automation-doctor](https://cenluma.itch.io/mac-automation-doctor)
+
+[![Two fictional jobs with the same label in the user LaunchAgents and system LaunchDaemons folders](images/mac-automation-doctor.png)](https://cenluma.itch.io/mac-automation-doctor)
+
 ## Deployment
 
 ### Apparency
