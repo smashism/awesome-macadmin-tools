@@ -129,6 +129,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 [![](images/swiftDialog.png)](https://github.com/swiftDialog/swiftDialog)
 
+### Atlas Care Core
+
+> Atlas Care Core is a free, MIT-licensed, read-only macOS command-line tool. It samples CPU activity, memory pressure, swap activity and available storage over a short window while a Mac feels slow, then explains what it measured and marks any reading it could not take. It does not change the Mac, and it has no account, no network connection and no telemetry.
+
+**Cost:** Free (MIT open source)
+
+**Link:** [https://github.com/AI-Labz-AI/atlas-care-core](https://github.com/AI-Labz-AI/atlas-care-core)
+
 ## Deployment
 
 ### Apparency
