@@ -711,6 +711,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 [![](images/imazingprofileeditor.png)](https://imazing.com/profile-editor)
 
+### U2 Secured Authenticator for Mac
+
+> An authorization plugin that adds phone-approved two-factor authentication to the macOS login window, sudo and SSH, with offline codes, MDM configuration and a sign-in log.
+
+**Cost:** Free for up to 1,000 active users; paid plans from $99/month.
+
+**Link:** [https://u2secured.com/mac-two-factor-authentication](https://u2secured.com/mac-two-factor-authentication)
+
 
 ---
 
