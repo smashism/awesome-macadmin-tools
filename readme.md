@@ -513,6 +513,14 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 
 [![](images/appcleaner.gif)](https://freemacsoft.net/appcleaner/)
 
+### Papack
+
+> Migrate macOS apps and their data to an external drive, one-click cleanup, and WeChat/QQ cache cleaning. Free and open source (GPL-3.0), localized in 14 languages.
+
+**Cost:** Free
+
+**Link:** [https://github.com/SSStingg/Papack](https://github.com/SSStingg/Papack)
+
 ### Escrow Buddy
 
 > An authorization plugin that helps MDM administrators regenerate and escrow FileVault recovery keys.
