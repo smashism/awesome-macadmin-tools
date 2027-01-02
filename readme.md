@@ -712,6 +712,16 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list.
 [![](images/imazingprofileeditor.png)](https://imazing.com/profile-editor)
 
 
+### FineDot
+
+> Native Apple Silicon Mac-to-Mac remote desktop for direct LAN or Tailscale sessions with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, selectable native IME, and automatic reconnect after reboots or IP changes.
+
+**Cost:** $24 Personal / $59 Team one-time purchase (unlimited free hosts, 14 active-day free trial)
+
+**Link:** [https://finedot.app/](https://finedot.app/)
+
+[![](images/finedot.png)](https://finedot.app/)
+
 ---
 
 ## License
